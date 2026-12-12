@@ -1,47 +1,73 @@
-# AI Training-Data Licensing
+# AI Training-Data Licensing — Idea Evaluation
 
-Research and operating repository for building an India-focused clinical real-world-data licensing and partnerships business.
+**Status: evaluating, not committed to building.**
 
-The thesis is to help hospitals, imaging centres, and pathology laboratories responsibly prepare and license anonymized, AI-ready datasets to medical-AI developers, data intermediaries, and frontier AI labs. Providers retain control of their records; this project focuses on partnerships, governance, metadata inventories, buyer demand, and commercial structures.
+This is a public, evidence-driven workspace for deciding whether there is a defensible company in helping Indian healthcare providers—and potentially other real-world operators—create, govern, and license valuable data or expert work for AI development.
 
-## Non-negotiable data rule
+The central question is not “what data can we obtain?” It is:
 
-**Never commit patient-level data, protected health information, DICOM files, reports, names, dates of birth, medical-record numbers, phone numbers, addresses, consent forms, credentials, or secrets to this repository.**
+> Can a specific buyer need be matched to data or expert work that we can source lawfully, deliver repeatedly, and monetize with attractive economics and a defensible advantage?
 
-Only aggregate, non-identifying inventory information and public research belong here. Patient-level processing must occur in separately approved, access-controlled clinical infrastructure under institutional, legal, and ethics oversight.
+Start with [EVALUATION.md](EVALUATION.md), then use the hypothesis register and experiment backlog to turn assumptions into evidence.
+
+## Current founder advantage
+
+The founder has access to a broad doctor network and relationships with small hospitals, pathology labs, and imaging centres. That may create faster access and trust. It is not yet a moat.
+
+The working moat hypothesis is a system of:
+
+- authorized, trusted provider relationships;
+- preferred, recurring, or cohort-specific rights where appropriate;
+- repeatable integrations and metadata inventories;
+- strong provenance, de-identification validation, clinical curation, and quality assurance;
+- longitudinal refresh and outcome linkage;
+- secure governed access; and
+- accumulated knowledge of real buyer requirements.
+
+Introductions and anonymization alone are unlikely to be durable.
+
+## Evaluation principles
+
+1. **Buyer requirement before collection.** Do not build speculative data inventory.
+2. **Evidence before narrative.** Written requirements, approvals, and paid pilots outweigh positive conversations.
+3. **One narrow pilot first.** Define the buyer, supplier, cohort or task, rights, cost, and success condition.
+4. **Preserve negative results.** A disproven hypothesis saves time and capital.
+5. **Healthcare first, not healthcare only.** Founder access makes it the first domain to test. Factory, nursing, restaurant, fleet, and other physical-AI data are separate hypotheses that require buyer-authored specifications before sensors are deployed.
+6. **Go, pivot, or stop.** The purpose of the repository is a decision, not confirmation.
 
 ## Repository map
 
-- `docs/buyers/` — buyer and intermediary profiles, evidence, and outreach questions.
-- `docs/india/` — Indian privacy, ethics, health-data, and cross-border requirements.
-- `docs/economics/` — revenue models, assumptions, and scenario calculations.
-- `docs/decisions/` — concise decision records capturing evidence, assumptions, alternatives, and conclusions.
-- `data/templates/` — safe templates for aggregate provider inventories and research tracking.
-- `data/research/` — public-source research datasets; no patient-level information.
-- `ROADMAP.md` — staged validation and execution plan.
+- [EVALUATION.md](EVALUATION.md) — decision criteria and current scorecard.
+- [ROADMAP.md](ROADMAP.md) — staged validation gates.
+- [docs/hypotheses/hypothesis-register.md](docs/hypotheses/hypothesis-register.md) — falsifiable assumptions.
+- [docs/experiments/experiment-backlog.md](docs/experiments/experiment-backlog.md) — cheapest tests in priority order.
+- [docs/customer-discovery/interview-guide.md](docs/customer-discovery/interview-guide.md) — buyer, provider, clinician, and physical-AI interviews.
+- [docs/market/market-map.md](docs/market/market-map.md) — distinct business models and adjacencies.
+- [docs/risks/risk-register.md](docs/risks/risk-register.md) — warning signals, mitigations, and kill conditions.
+- `docs/buyers/` — sourced buyer and intermediary profiles.
+- `docs/india/` — Indian privacy, ethics, health-data, and cross-border baseline.
+- `docs/economics/` — revenue structures and bottom-up scenarios.
+- `docs/decisions/` — evidence, alternatives, conclusions, and consequences.
+- `data/templates/` — public-safe templates for aggregate inventories, interviews, and experiments.
 
-## Current conclusion
+## Non-negotiable data rule
 
-The clearest initial wedge is an aggregated network of Indian imaging providers with original-quality DICOM studies linked to radiology reports. Gradient Health is the strongest publicly verified first buyer candidate because a 2026–27 U.S. National Cancer Institute profile names OpenAI, Anthropic, and Meta among its customers.
+**Never commit patient-level data, protected health information, DICOM files, reports, names, dates of birth, medical-record numbers, phone numbers, addresses, consent forms, credentials, confidential buyer specifications, private commercial terms, or secrets to this repository.**
 
-The public Gradient economics are a recurring revenue share, not a fixed price per scan. Its published illustration uses a 20% "typical" provider share of attributable customer revenue. Actual value depends on modality, rarity, scale, linked reports, outcomes, usability, rights, and current demand.
+Only public research, sanitized notes, and aggregate non-identifying inventory information belong here. Patient- or worker-level processing requires separately approved, access-controlled infrastructure, organizational authority, contracts, legal basis, appropriate ethics review, security controls, and documented governance.
 
-## Research standard
+Because this repository is public, treat every commit as publishable.
 
-Every material claim should include:
+## Research and reasoning standard
 
-1. Source URL.
-2. Publication or access date.
-3. Source type: primary, government, company, regulatory, or secondary.
-4. Exact claim supported.
-5. Confidence level.
-6. Open questions or contradictions.
+For every material claim, record the source, date, claim supported, source type, confidence, contradictions, and open questions. Mark marketing claims as self-reported.
 
-Prefer primary company materials, government publications, statutory notifications, and regulatory guidance. Mark company marketing claims as self-reported.
+This repository stores decision-relevant rationale—assumptions, evidence, alternatives, and conclusions—not private chain-of-thought.
 
-## Working vocabulary
+## Working descriptions
 
-Preferred description: **Clinical Real-World Data Licensing and Partnerships Platform**.
+For the healthcare hypothesis: **Clinical Real-World Data Licensing and Partnerships Platform**.
 
-Avoid "selling patient data." Use "licensing anonymized clinical datasets," "governed data access," or "clinical real-world-data partnerships."
+For the broader category: **AI Data Partnerships and Evaluation Infrastructure**.
 
+Avoid “selling patient data.” Use precise descriptions such as “licensing governed, de-identified clinical datasets,” “controlled data access,” or “prospective expert evaluation.”
